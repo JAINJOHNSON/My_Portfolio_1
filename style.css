@@ -1,0 +1,273 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #050a09;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+}
+
+.playfair-text {
+    font-family: 'Playfair Display', serif;
+    /* font-size: 18px; */
+    /* font-weight: 500; */
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    background-color: #020504;
+    min-height: 100vh;
+    padding: 25px;
+    border-right: 1px solid #173c2e;
+    position: sticky;
+    top: 0;
+}
+
+.logo h1 {
+    color: #39e98a;
+    font-weight: bold;
+}
+
+.logo h2 {
+    color: #39e98a;
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 20px;
+}
+
+.logo small {
+    color: #aaa;
+}
+
+.sidebar .nav-link {
+    color: white;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: #123a29;
+    border: 1px solid #39e98a;
+    color: #39e98a;
+}
+
+.social-links {
+    position: absolute;
+    bottom: 20px;
+}
+
+.social-links a {
+    color: #39e98a;
+    margin-right: 12px;
+    font-size: 18px;
+}
+
+.social-links p {
+    font-size: 12px;
+}
+
+
+/* MAIN CONTENT */
+
+.main-content {
+    padding: 25px 35px;
+}
+
+header {
+    border-bottom: 1px solid #244435;
+    padding-bottom: 15px;
+}
+
+header h3 {
+    color: #39e98a;
+}
+
+
+/* PROFILE CARD */
+
+.profile-card {
+    border: 1px solid #26734d;
+    border-radius: 12px;
+    padding: 25px;
+    background-color: #0a1510;
+    box-shadow: 0 0 12px #123d2b;
+}
+
+.profile-card h5 {
+    color: #39e98a;
+}
+
+.profile-card p {
+    color: #ddd;
+}
+
+.profile-card h6 {
+    color: #6bcf9c;
+}
+
+.profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #39e98a;
+}
+
+.btn-success {
+    background-color: #39e98a;
+    color: #001c0e;
+    border: none;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.btn-success:hover {
+    background-color: #20bd6b;
+    color: black;
+}
+
+
+/* SECTIONS */
+
+.section h4 {
+    color: #39e98a;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.section a {
+    color: #39e98a;
+    text-decoration: none;
+}
+
+.timeline {
+    border-left: 2px solid #39e98a;
+    padding-left: 20px;
+}
+
+.timeline span {
+    color: #39e98a;
+}
+
+.section-title{
+    text-align: center;
+    border-bottom: 1px solid #315b48;
+    padding: 12px 12px;
+    margin: 12px;
+}
+
+
+/* SKILLS */
+
+.skills span {
+    display: inline-block;
+    border: 1px solid #315b48;
+    border-radius: 20px;
+    padding: 12px 12px;
+    margin: 12px;
+    font-size: 12px;
+    background-color: #101c16;
+    color: #b9e8cc;
+}
+
+/* PROJECT ICONS  */
+
+.project_icons{
+    background-color: #0b1811;
+    border: 1px solid #315b48;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 15px;
+    align-items: center;
+
+    
+}
+
+
+
+
+/* PROJECT CARDS */
+
+.project-card {
+    background-color: #0b1811;
+    /* background-color: white; */
+    border: 1px solid #315b48;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+    
+}
+
+.project-card:hover {
+    border-color: #39e98a;
+    box-shadow: 0 0 12px #236b46;
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.project-card h6 {
+    color: #fff;
+    margin-top: 10px;
+}
+
+.project-card small {
+    color: #39e98a;
+}
+
+
+/* CONTACT */
+
+#contact {
+    border-top: 1px solid #315b48;
+    padding-top: 20px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .sidebar {
+        min-height: auto;
+        position: relative;
+        padding: 15px;
+    }
+
+    .sidebar .nav {
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        margin-top: 15px !important;
+    }
+
+    .sidebar .nav-link {
+        margin-right: 5px;
+    }
+
+    .social-links {
+        display: none;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+}
